@@ -1,0 +1,5 @@
+fastapi==0.165.0
+gTTS==2.5.4
+openai==3.49.0
+python-multipart==0.0.33
+uvicorn==0.54.0
